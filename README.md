@@ -1,6 +1,16 @@
 4-bit ALU Design and Simulation
 This project presents the design and implementation of a 4-bit Arithmetic Logic Unit (ALU) using a comprehensive digital design workflow.
 
+Layouts:
+**NOT gate**:
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
 Features
 The ALU accepts two 4-bit inputs (A and B) and two select lines (s 
 1
